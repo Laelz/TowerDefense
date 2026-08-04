@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blank Pixel Game"
+  short_description: "Desenvolver e manter o projeto no GameMaker"
+  default_prompt: "Use $blank-pixel-game para analisar e desenvolver o Blank Pixel Game."
